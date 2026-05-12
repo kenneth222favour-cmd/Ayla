@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AYLA'S | Luxury Feet & Nail Studio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    *{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Poppins',sans-serif;
+      overflow-x:hidden;
+      background:#fffafc;
+    }
+
+    /* LOADER */
+    #loader{
+      position:fixed;
+      inset:0;
+      background:#fff;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      z-index:99999;
+      transition:0.8s ease;
+    }
+
+    .loader-circle{
+      width:90px;
+      height:90px;
+      border:7px solid #fbcfe8;
+      border-top:7px solid #ec4899;
+      border-radius:50%;
+      animation:spin 1s linear infinite;
+    }
+
+    @keyframes spin{
+      100%{
+        transform:rotate(360deg);
+      }
+    }
+
+    .hero-bg{
+      background:
+      linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+      url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=2070&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+    }
+
+    .glass{
+      backdrop-filter:blur(10px);
+      background:rgba(255,255,255,0.15);
+    }
+
+    .floating{
+      animation:float 4s ease-in-out infinite;
+    }
+
+    @keyframes float{
+      0%,100%{
+        transform:translateY(0px);
+      }
+      50%{
+        transform:translateY(-12px);
+      }
+    }
+
+    .gallery img{
+      transition:0.4s ease;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="text-center">
+      <div class="loader-circle mx-auto mb-5"></div>
+      <h1 class="text-3xl font-bold text-pink-500 tracking-widest">
+        AYLA'S
+      </h1>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur-lg shadow-sm">
+    <div class="max-w-7xl mx-auto px-5 lg:px-10">
+      <div class="flex items-center justify-between h-20">
+
+        <h1 class="text-2xl font-bold text-pink-500">
+          AYLA'S
+        </h1>
+
+        <nav class="hidden md:flex items-center gap-8 font-medium">
+          <a href="#home" class="hover:text-pink-500 duration-300">Home</a>
+          <a href="#services" class="hover:text-pink-500 duration-300">Services</a>
+          <a href="#gallery" class="hover:text-pink-500 duration-300">Gallery</a>
+          <a href="#reviews" class="hover:text-pink-500 duration-300">Reviews</a>
+          <a href="#contact" class="hover:text-pink-500 duration-300">Contact</a>
+        </nav>
+
+        <a href="#contact"
+          class="hidden md:block bg-pink-500 hover:bg-pink-600 text-white px-6 py-3 rounded-full duration-300">
+          Book Now
+        </a>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home"
+    class="hero-bg min-h-screen flex items-center justify-center text-center px-4">
+
+    <div class="max-w-4xl mx-auto text-white">
+
+      <p data-aos="fade-up"
+        class="uppercase tracking-[6px] text-pink-300 mb-5">
+        Luxury Nail & Feet Care
+      </p>
+
+      <h1 data-aos="zoom-in"
+        class="text-4xl sm:text-5xl lg:text-7xl font-bold leading-tight mb-6">
+        Beautiful Nails <br>
+        Beautiful Confidence
+      </h1>
+
+      <p data-aos="fade-up"
+        class="text-base sm:text-lg text-gray-200 max-w-2xl mx-auto mb-10">
+        AYLA'S gives your hands and feet the luxury treatment they deserve.
+        Premium nail art, pedicure, manicure and spa care in a relaxing atmosphere.
+      </p>
+
+      <div data-aos="fade-up"
+        class="flex flex-col sm:flex-row justify-center gap-5">
+
+        <a href="#services"
+          class="bg-pink-500 hover:bg-pink-600 px-8 py-4 rounded-full text-white font-semibold duration-300">
+          Explore Services
+        </a>
+
+        <a href="#gallery"
+          class="glass border border-white/20 px-8 py-4 rounded-full text-white hover:bg-white hover:text-black duration-300">
+          View Gallery
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+  <section class="py-24 px-5 lg:px-10 bg-white overflow-hidden">
+
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 items-center">
+
+      <div data-aos="fade-right">
+        <img
+          src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?q=80&w=1974&auto=format&fit=crop"
+          class="rounded-[30px] shadow-2xl w-full object-cover floating"
+          alt="">
+      </div>
+
+      <div data-aos="fade-left">
+
+        <p class="text-pink-500 font-semibold mb-3">
+          ABOUT AYLA'S
+        </p>
+
+        <h2 class="text-4xl lg:text-5xl font-bold leading-tight mb-6">
+          Premium Nail Experience
+        </h2>
+
+        <p class="text-gray-600 leading-8 mb-6">
+          We combine luxury beauty care with modern nail artistry to create a flawless experience.
+          From elegant manicures to refreshing spa pedicures, every detail is designed for comfort,
+          beauty and confidence.
+        </p>
+
+        <div class="grid grid-cols-2 gap-5">
+
+          <div class="bg-pink-50 p-6 rounded-3xl">
+            <h3 class="text-3xl font-bold text-pink-500 mb-2">5+</h3>
+            <p class="text-gray-600">Years Experience</p>
+          </div>
+
+          <div class="bg-pink-50 p-6 rounded-3xl">
+            <h3 class="text-3xl font-bold text-pink-500 mb-2">2k+</h3>
+            <p class="text-gray-600">Happy Clients</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services"
+    class="py-24 bg-pink-50 px-5 lg:px-10 overflow-hidden">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-16">
+
+        <p data-aos="fade-up"
+          class="text-pink-500 font-semibold mb-3">
+          OUR SERVICES
+        </p>
+
+        <h2 data-aos="zoom-in"
+          class="text-4xl lg:text-5xl font-bold">
+          What We Offer
+        </h2>
+
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- CARD -->
+        <div data-aos="fade-up"
+          class="bg-white p-8 rounded-[30px] shadow-lg hover:-translate-y-3 duration-500">
+
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+            class="w-16 mb-6"
+            alt="">
+
+          <h3 class="text-2xl font-semibold mb-4">
+            Luxury Pedicure
+          </h3>
+
+          <p class="text-gray-600 leading-7">
+            Deep cleansing, exfoliation and relaxation treatments for soft healthy feet.
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+        <div data-aos="fade-up" data-aos-delay="150"
+          class="bg-white p-8 rounded-[30px] shadow-lg hover:-translate-y-3 duration-500">
+
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png"
+            class="w-16 mb-6"
+            alt="">
+
+          <h3 class="text-2xl font-semibold mb-4">
+            Nail Extensions
+          </h3>
+
+          <p class="text-gray-600 leading-7">
+            Beautiful acrylic and gel extensions with long lasting premium finish.
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+        <div data-aos="fade-up" data-aos-delay="300"
+          class="bg-white p-8 rounded-[30px] shadow-lg hover:-translate-y-3 duration-500">
+
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png"
+            class="w-16 mb-6"
+            alt="">
+
+          <h3 class="text-2xl font-semibold mb-4">
+            Nail Art
+          </h3>
+
+          <p class="text-gray-600 leading-7">
+            Trendy custom nail art designs created to match your personal style.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery"
+    class="py-24 px-5 lg:px-10 bg-white overflow-hidden">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-16">
+
+        <p class="text-pink-500 font-semibold mb-3">
+          OUR GALLERY
+        </p>
+
+        <h2 class="text-4xl lg:text-5xl font-bold">
+          Beauty In Every Detail
+        </h2>
+
+      </div>
+
+      <div class="gallery grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <img data-aos="zoom-in"
+          src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=1974&auto=format&fit=crop"
+          class="rounded-[25px] h-[350px] w-full object-cover shadow-xl"
+          alt="">
+
+        <img data-aos="zoom-in" data-aos-delay="150"
+          src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=1974&auto=format&fit=crop"
+          class="rounded-[25px] h-[350px] w-full object-cover shadow-xl"
+          alt="">
+
+        <img data-aos="zoom-in" data-aos-delay="300"
+          src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=1974&auto=format&fit=crop"
+          class="rounded-[25px] h-[350px] w-full object-cover shadow-xl"
+          alt="">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews"
+    class="py-24 bg-pink-50 px-5 lg:px-10 overflow-hidden">
+
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-16">
+
+        <p class="text-pink-500 font-semibold mb-3">
+          CLIENT REVIEWS
+        </p>
+
+        <h2 class="text-4xl lg:text-5xl font-bold">
+          What Clients Say
+        </h2>
+
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <div data-aos="fade-up"
+          class="bg-white p-8 rounded-[30px] shadow-lg">
+
+          <p class="text-gray-600 leading-8 mb-6">
+            “Absolutely the best nail experience I’ve had. The atmosphere is classy and relaxing.”
+          </p>
+
+          <h4 class="font-semibold text-lg">
+            Sophia M.
+          </h4>
+
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="150"
+          class="bg-white p-8 rounded-[30px] shadow-lg">
+
+          <p class="text-gray-600 leading-8 mb-6">
+            “My pedicure lasted weeks and the nail art was flawless. Highly recommend AYLA'S.”
+          </p>
+
+          <h4 class="font-semibold text-lg">
+            Jasmine R.
+          </h4>
+
+        </div>
+
+        <div data-aos="fade-up" data-aos-delay="300"
+          class="bg-white p-8 rounded-[30px] shadow-lg">
+
+          <p class="text-gray-600 leading-8 mb-6">
+            “Luxury service from start to finish. Everything looks clean, elegant and professional.”
+          </p>
+
+          <h4 class="font-semibold text-lg">
+            Chloe T.
+          </h4>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact"
+    class="py-24 px-5 lg:px-10 bg-white overflow-hidden">
+
+    <div class="max-w-5xl mx-auto bg-pink-500 rounded-[40px] p-8 sm:p-12 text-white text-center">
+
+      <p class="uppercase tracking-[4px] mb-4">
+        BOOK APPOINTMENT
+      </p>
+
+      <h2 class="text-4xl lg:text-5xl font-bold mb-6">
+        Ready For A Luxury Nail Session?
+      </h2>
+
+      <p class="text-pink-100 max-w-2xl mx-auto mb-10">
+        Treat yourself to premium nail and feet care with AYLA'S.
+        Book your appointment today and glow with confidence.
+      </p>
+
+      <a href="#"
+        class="bg-white text-pink-500 hover:bg-black hover:text-white px-10 py-4 rounded-full font-semibold duration-300 inline-block">
+        Book Now
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-white py-8 px-5">
+
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-5">
+
+      <h2 class="text-2xl font-bold text-pink-500">
+        AYLA'S
+      </h2>
+
+      <p class="text-gray-400 text-center">
+        © 2026 AYLA'S Nail & Feet Studio. All Rights Reserved.
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration:1000,
+      once:true
+    });
+
+    // LOADER
+    window.addEventListener("load", () => {
+      const loader = document.getElementById("loader");
+
+      setTimeout(() => {
+        loader.style.opacity = "0";
+        loader.style.visibility = "hidden";
+      },1500);
+    });
+  </script>
+
+</body>
+</html>
